@@ -1,0 +1,8 @@
+{
+  "name": "Remix TunnelNG",
+  "description": "TunnelNG - V2Ray, Xray, and Aether proxy client for Android by MiladMoro88",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

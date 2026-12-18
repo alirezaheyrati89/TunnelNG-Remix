@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="live_notif_title">#F2EFF4</color>
+    <color name="live_notif_subtitle">#F2EFF4</color>
+    <color name="live_notif_secondary">#C2BEC9</color>
+    <color name="live_notif_cart_bg">#282A30</color>
+    <color name="live_notif_cart_stroke">#3B3E47</color>
+    <color name="live_notif_connected_accent">#66BB6A</color>
+    <color name="live_notif_disconnected_accent">#FF8A65</color>
+    <color name="live_notif_added_accent">#FFA726</color>
+</resources>
